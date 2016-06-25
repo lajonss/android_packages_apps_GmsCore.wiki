@@ -15,6 +15,7 @@ What did I do:
 What did I check:
 * updating an app through BlankStore (called Ftp Server)
 * running an app that (I think) requires google services (called Jakdojade)
+* downloading some apps
 
 Issues:
 * Google Play accounts seem to disappear upon reboot, so keep your ''Android ID'' somewhere handy.
