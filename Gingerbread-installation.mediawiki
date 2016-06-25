@@ -6,9 +6,9 @@ What did I do:
 *** installed the [http://forum.xda-developers.com/xposed/xposed-ported-to-gingerbread-update-to-t2739034 GB version] of Xposed
 ** at step 3.
 *** built '''microG Services Core''' from this repo - [https://github.com/microg/android_packages_apps_GmsCore/wiki/Building helpful link]
-**** [https://github.com/lajonss/android_packages_apps_GmsCore/releases/tag/gb-0.1-0.2.3 signed apk]
+**** [https://github.com/lajonss/android_packages_apps_GmsCore/releases/tag/gb-0.1-0.2.3 release] - built and signed
 *** built '''FakeGapps'''  from [https://github.com/lajonss/FakeGApps that repo], using same building and signing instructions
-**** [https://github.com/lajonss/FakeGApps/releases/tag/gb-0.1-1.1 signed apk]
+**** [https://github.com/lajonss/FakeGApps/releases/tag/gb-0.1-1.1 release] - built and signed
 *** helpfull command: <code>keytool -genkeypair -keyalg RSA -sigalg SHA1withRSA -alias myalias</code>
 * It may be a good idea to check whether xposed modules are installed in internal memory (not on sd card). Loading apps from sd takes like forever (at least in case of my phone), and Xposed framework doesn't bother to wait for sd apps to load.
 
