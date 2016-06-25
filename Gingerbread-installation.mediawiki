@@ -1,0 +1,14 @@
+I successfully tried to install BlankStore.apk on Android 2.3.7 phone (Samsung GT-i5700).
+
+What did I do:
+* Followed [https://o9i.de/2015/10/23/howto-gmscore.html this guide]
+** at step 2.
+*** installed the [http://forum.xda-developers.com/xposed/xposed-ported-to-gingerbread-update-to-t2739034 GB version] of Xposed
+** at step 3.
+*** built '''microG Services Core''' from this repo - [https://github.com/microg/android_packages_apps_GmsCore/wiki/Building helpful link]
+*** built '''FakeGapps'''  from [https://github.com/lajonss/FakeGApps that repo], using same building and signing instructions
+*** helpfull command: <code>keytool -genkeypair -keyalg RSA -sigalg SHA1withRSA -alias myalias</code>
+
+What did I check:
+* updating an app through BlankStore (called Ftp Server)
+* running an app that (I think) requires google services (called Jakdojade)
