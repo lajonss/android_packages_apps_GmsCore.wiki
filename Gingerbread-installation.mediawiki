@@ -13,8 +13,8 @@ What did I do:
 * It may be a good idea to check whether xposed modules are installed in internal memory (not on sd card). Loading apps from sd takes like forever (at least in case of my phone), and Xposed framework doesn't bother to wait for sd apps to load.
 
 What did I check:
-* updating an app through BlankStore (called Ftp Server)
-* running an app that (I think) requires google services (called Jakdojade)
+* updating an app through BlankStore
+* running an app that (I think) requires google services (app is called Jakdojade)
 * downloading some apps through BlankStore
 
 Issues:
