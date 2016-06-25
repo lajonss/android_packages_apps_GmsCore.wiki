@@ -8,6 +8,7 @@ What did I do:
 *** built '''microG Services Core''' from this repo - [https://github.com/microg/android_packages_apps_GmsCore/wiki/Building helpful link]
 *** built '''FakeGapps'''  from [https://github.com/lajonss/FakeGApps that repo], using same building and signing instructions
 *** helpfull command: <code>keytool -genkeypair -keyalg RSA -sigalg SHA1withRSA -alias myalias</code>
+* It may be a good idea to check whether xposed modules are installed in internal memory (not on sd card). Loading apps from sd takes like forever (at least in case of my phone), and Xposed framework doesn't bother to wait for sd apps to load.
 
 What did I check:
 * updating an app through BlankStore (called Ftp Server)
